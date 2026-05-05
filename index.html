@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wood & Style Furniture | Premium Furniture Hub</title>
+
+<style>
+  /* PREMIUM WOOD & GOLD COLORS */
+  :root {
+    --primary-wood: #5d4037; /* Deep Wood */
+    --gold-accent: #d4af37;  /* Luxury Gold */
+    --whatsapp-green: #25D366;
+    --light-bg: #fdfbf9;
+  }
+
+  /* SASEKA PRELOADER */
+  #loader-wrapper {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: var(--primary-wood);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    transition: opacity 0.8s ease-out;
+  }
+  
+  .loader-content { text-align: center; color: white; }
+  #loader-text { font-size: 24px; font-weight: bold; letter-spacing: 2px; }
+  #percentage { font-size: 80px; font-weight: 900; color: var(--gold-accent); }
+  #brand-load { font-size: 22px; color: #ddd; border-top: 2px solid var(--gold-accent); padding-top: 10px; margin-top: 10px; }
+
+  /* MAIN STYLES */
+  body { margin: 0; font-family: 'Georgia', serif; background: var(--light-bg); color: #333; line-height: 1.6; }
+  
+  .hero {
+    background: linear-gradient(rgba(45, 30, 24, 0.8), rgba(45, 30, 24, 0.8)),
+    url('https://images.unsplash.com/photo-1505693416388-ac5ce068fe85') center/cover;
+    color: white; text-align: center; padding: 120px 20px;
+    border-bottom: 5px solid var(--gold-accent);
+  }
+
+  .hero h1 { font-size: 48px; margin: 0; text-transform: uppercase; letter-spacing: 3px; color: var(--gold-accent); }
+
+  /* LIVE TIME BAR */
+  .live-status-bar {
+    background: #1a1a1a; color: var(--gold-accent);
+    text-align: center; padding: 10px; font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+    border-bottom: 2px solid var(--gold-accent);
+    position: sticky; top: 0; z-index: 100;
+  }
+
+  .btn {
+    display: inline-block; margin: 10px; padding: 16px 32px;
+    background: var(--whatsapp-green); color: white; text-decoration: none;
+    border-radius: 8px; font-weight: bold; transition: 0.4s;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  }
+  .btn-layby { background: var(--primary-wood); color: var(--gold-accent); border: 1px solid var(--gold-accent); }
+  .btn:hover { transform: translateY(-5px); filter: brightness(1.1); }
+
+  .container { padding: 40px 20px; max-width: 850px; margin: auto; }
+
+  .card {
+    background: white; padding: 30px; margin-top: 25px;
+    border-radius: 5px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    border-left: 6px solid var(--primary-wood);
+  }
+  
+  .card h3 { margin-top: 0; color: var(--primary-wood); border-bottom: 1px solid #eee; padding-bottom: 10px; }
+
+  .live-update-box {
+    background: #e8f5e9; border: 1px dashed var(--whatsapp-green);
+    padding: 15px; border-radius: 8px; margin: 20px 0;
+    font-size: 14px; color: #2e7d32;
+  }
+
+  /* FORM STYLES */
+  .order-form { 
+    background: #fff; padding: 40px; border-radius: 10px; margin-top: 40px; 
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1); border: 2px solid var(--gold-accent); 
+  }
+  .order-form h2 { text-align: center; color: var(--primary-wood); }
+  input, textarea {
+    width: 100%; padding: 14px; border: 1px solid #ccc;
+    border-radius: 4px; box-sizing: border-box; font-size: 16px; margin-bottom: 15px;
+  }
+
+  .submit-btn {
+    width: 100%; padding: 18px; background: var(--primary-wood); color: var(--gold-accent);
+    border: none; border-radius: 4px; font-size: 18px; font-weight: bold;
+    cursor: pointer; transition: 0.3s;
+  }
+  .submit-btn:hover { background: #3e2723; color: white; }
+
+  img { width: 100%; border-radius: 5px; margin-top: 20px; border: 3px solid var(--gold-accent); }
+  footer { text-align: center; padding: 50px; background: var(--primary-wood); color: #ccc; margin-top: 60px; }
+  .gold { color: var(--gold-accent); }
+</style>
+</head>
+<body>
+
+<div id="loader-wrapper">
+  <div class="loader-content">
+    <div id="loader-text">Welcome to Premium Furniture Hub</div>
+    <div id="percentage">0%</div>
+    <div id="brand-load">WOOD & STYLE</div>
+  </div>
+</div>
+
+<div id="main-content" style="opacity: 0;">
+  <div class="live-status-bar">
+    SYSTEM LIVE: <span id="live-clock"></span> | 🟢 AGENT ONLINE
+  </div>
+
+  <div class="hero">
+    <h1>WOOD & STYLE</h1>
+    <p>Premium Furniture Hub | The Best in South Africa</p>
+    <a class="btn" href="#order-section">Place Your Order</a>
+    <a class="btn btn-layby" href="https://wa.me/27826719325?text=New%20clients%20for%20layby">Start Lay-by</a>
+  </div>
+
+  <div class="container">
+    
+    <div class="live-update-box">
+      <strong>LIVE UPDATE:</strong> We are currently processing orders. 
+      Deliveries take only 2-4 days<span style="font-weight: bold; color: var(--whatsapp-green);">ACTIVE</span>.
+    </div>
+
+    <div class="card">
+      <h3>🚚 Delivery Pricing</h3>
+      <p>✅ <span class="gold" style="font-weight: bold;">FREE Delivery throughout Gauteng.</span></p>
+      <p>📍 Outside Gauteng: <b>R450</b> delivery fee.</p>
+      <p><i>If you place your order today, you will receive your order before 4 days.</i></p>
+    </div>
+
+    <div class="card">
+      <h3>📍 Store Location</h3>
+      <p><b>386 Francis Baard St, Pretoria Central, Pretoria, 0002</b></p>
+    </div>
+
+    <div class="card">
+      <h3>⚠️ Important Policy</h3>
+      <p>
+        No cash on delivery is available because some customers place orders and later do not respond to our calls when we are ready to deliver. Imagine placing an order just to waste our time—if a customer is serious, they should place the order and pay in full to secure a delivery date.
+
+This has caused many orders to be cancelled, especially in December last year. At that time, a customer placed an order and was supposed to wait 2–4 days for delivery, but could not be reached.
+
+If you place your order today, you will receive it between Tuesday and Wednesday, dear.
+      </p>
+    </div>
+
+    <div class="order-form" id="order-section">
+      <h2>📝 Official Order Form</h2>
+      <div style="margin-bottom: 20px; font-weight: bold; color: var(--primary-wood); text-align: center;">
+        DATE: <span id="form-date"></span>
+      </div>
+      
+      <input type="text" id="name" placeholder="Full Name" required>
+      <textarea id="address" rows="3" placeholder="Full Delivery Address" required></textarea>
+      <input type="tel" id="phone" placeholder="WhatsApp Number" required>
+      <input type="text" id="item" placeholder="Furniture Item Description" required>
+      
+      <button class="submit-btn" onclick="sendToWhatsApp()">SUBMIT ORDER VIA WHATSAPP</button>
+    </div>
+
+    <div class="card">
+      <h3>🛏 Furniture Gallery</h3>
+      <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85" alt="Premium Wood Bed">
+    </div>
+  </div>
+
+  <footer>
+    <p><b class="gold">WOOD & STYLE | PREMIUM FURNITURE HUB</b></p>
+    <p>Pretoria Central | Est. 2026</p>
+    <p>© 2026 All Rights Reserved</p>
+  </footer>
+</div>
+
+<script>
+// LIVE CLOCK & DATE
+function updateClock() {
+    const now = new Date();
+    const options = { weekday: 'short', year: 'numeric', month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit', second: '2-digit' };
+    const timeString = now.toLocaleString('en-ZA', options);
+    document.getElementById('live-clock').textContent = timeString;
+    document.getElementById('form-date').textContent = now.toLocaleDateString('en-ZA');
+}
+setInterval(updateClock, 1000);
+updateClock();
+
+// PRELOADER
+let percent = 0;
+let loader = setInterval(() => {
+  percent += 2;
+  document.getElementById("percentage").innerHTML = percent + "%";
+  if(percent >= 100) {
+    clearInterval(loader);
+    document.getElementById("loader-wrapper").style.opacity = "0";
+    setTimeout(() => {
+      document.getElementById("loader-wrapper").style.display = "none";
+      document.getElementById("main-content").style.opacity = "1";
+      document.getElementById("main-content").style.transition = "opacity 1s";
+    }, 800);
+  }
+}, 40);
+
+// WHATSAPP SEND
+function sendToWhatsApp() {
+  const name = document.getElementById('name').value;
+  const address = document.getElementById('address').value;
+  const phone = document.getElementById('phone').value;
+  const item = document.getElementById('item').value;
+  const date = new Date().toLocaleString();
+
+  if(!name || !address || !phone || !item) {
+    alert("Please fill in all details");
+    return;
+  }
+
+  const message = `*PREMIUM FURNITURE HUB ORDER*%0A` +
+                  `*Date:* ${date}%0A%0A` +
+                  `*Name:* ${name}%0A` +
+                  `*Address:* ${address}%0A` +
+                  `*Phone:* ${phone}%0A` +
+                  `*Items:* ${item}%0A%0A` +
+                  `_I am ready for the invoice and Tuesday/Wednesday delivery._`;
+
+  window.open(`https://wa.me/27826719325?text=${message}`, '_blank');
+}
+</script>
+
+</body>
+</html>
